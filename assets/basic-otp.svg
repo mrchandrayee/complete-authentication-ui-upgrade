@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#565fe9"/><stop offset="1" stop-color="#7470f1"/></linearGradient>
+ <linearGradient id="phone" x2="1" y2="1"><stop stop-color="#38c7ff"/><stop offset="1" stop-color="#1269e9"/></linearGradient>
+ <linearGradient id="shield" x2="1" y2="1"><stop stop-color="#a9f4ff"/><stop offset="1" stop-color="#3994ff"/></linearGradient>
+</defs>
+<circle cx="212" cy="169" r="135" fill="url(#bg)" opacity=".17"/>
+<path d="M40 282h340" stroke="#d8e9ff" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<!-- floating security badges -->
+<path d="M77 91l28-12 28 12v27c0 22-16 34-28 40-12-6-28-18-28-40z" fill="url(#shield)" stroke="#d9fbff" stroke-width="3"/>
+<path d="M91 115l10 10 19-23" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="337" cy="71" r="22" fill="#f5fbff" opacity=".95"/>
+<path d="M326 71h22M337 60v22" stroke="#3a8eff" stroke-width="5" stroke-linecap="round"/>
+<!-- device -->
+<rect x="154" y="43" width="143" height="236" rx="22" fill="#15295e" stroke="#d7eaff" stroke-width="5"/>
+<rect x="164" y="57" width="123" height="207" rx="13" fill="#f8fbff"/>
+<rect x="208" y="49" width="36" height="4" rx="2" fill="#9ab6e7"/>
+<circle cx="225" cy="101" r="25" fill="#dceaff"/>
+<circle cx="225" cy="94" r="9" fill="#3977db"/>
+<path d="M207 115q18-21 36 0" fill="#3977db"/>
+<text x="225" y="145" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#24355c">Verify account</text>
+<rect x="184" y="159" width="82" height="12" rx="6" fill="#dce6f7"/>
+<rect x="184" y="178" width="82" height="12" rx="6" fill="#dce6f7"/>
+<rect x="184" y="198" width="82" height="25" rx="7" fill="#4b70e9"/>
+<path d="M215 238v-8a10 10 0 0 1 20 0v8" fill="none" stroke="#426fe2" stroke-width="5"/>
+<rect x="210" y="237" width="30" height="23" rx="5" fill="#426fe2"/>
+<!-- character -->
+<circle cx="108" cy="193" r="20" fill="#f0b48e"/>
+<path d="M88 190q-1-32 27-30 20 2 18 25l-10-10-20 4z" fill="#20264b"/>
+<path d="M89 218q20-16 39 0l14 61H79z" fill="#172e75"/>
+<path d="M93 226l-15 39-12 12" stroke="#f0b48e" stroke-width="10" stroke-linecap="round"/>
+<path d="M123 226l19 28 12 4" stroke="#f0b48e" stroke-width="10" stroke-linecap="round"/>
+<path d="M94 278l-7 21M121 278l8 21" stroke="#192b68" stroke-width="11" stroke-linecap="round"/>
+<path d="M81 301h-16M126 301h17" stroke="#f8fbff" stroke-width="8" stroke-linecap="round"/>
+<!-- small floating lock -->
+<circle cx="331" cy="218" r="36" fill="#eaf5ff" opacity=".96"/>
+<rect x="315" y="213" width="32" height="26" rx="6" fill="#2674e8"/>
+<path d="M322 213v-8a9 9 0 0 1 18 0v8" fill="none" stroke="#2674e8" stroke-width="5"/>
+<circle cx="331" cy="224" r="3" fill="#fff"/>
+</svg>

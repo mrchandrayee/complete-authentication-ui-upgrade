@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f7fb">
+<title>Complete Authentication UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="app-shell">
+  <header class="page-heading">
+    <span class="episode">FINAL EPISODE</span>
+    <h1>COMPLETE AUTHENTICATION<br>UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <div class="mode-switch" role="group" aria-label="Authentication UI version">
+    <button class="mode-button active" type="button" data-mode="basic">Basic Authentication UI</button>
+    <button class="mode-button" type="button" data-mode="premium">Premium Authentication UI</button>
+  </div>
+
+  <section class="auth-card" id="authCard" data-mode="basic">
+    <aside class="art-panel">
+      <div class="art-copy">
+        <h2 id="artTitle">Welcome Back!</h2>
+        <p id="artSubtitle">Your journey continues here.</p>
+      </div>
+      <img id="artImage" src="assets/basic-login.svg" alt="Account security illustration">
+      <span class="art-orb orb-one"></span><span class="art-orb orb-two"></span>
+    </aside>
+
+    <section class="form-panel">
+      <div class="screen active" data-screen="login">
+        <div class="form-heading"><h2>Sign in to your account</h2><p>Enter your details to sign in.</p></div>
+        <div class="social-row premium-only">
+          <button class="social-button" type="button" data-social="Google"><b class="google-mark">G</b> Continue with Google</button>
+          <button class="social-button" type="button" data-social="Apple"><b class="apple-mark">●</b> Continue with Apple</button>
+        </div>
+        <div class="or-divider premium-only"><span>OR</span></div>
+        <form id="loginForm" novalidate>
+          <label class="field-label" for="loginEmail">Email Address</label>
+          <input class="text-input" id="loginEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <label class="field-label" for="loginPassword">Password</label>
+          <div class="password-wrap"><input class="text-input" id="loginPassword" type="password" placeholder="Enter your password" autocomplete="current-password" required><button class="eye-button" type="button" data-toggle-password="loginPassword" aria-label="Show password">◉</button></div>
+          <div class="form-options"><label class="check-label"><input type="checkbox" id="rememberMe"> Remember me</label><button class="link-button" type="button" data-go="forgot">Forgot password?</button></div>
+          <p class="form-error" id="loginError" role="alert"></p>
+          <button class="primary-button" type="submit">Sign In</button>
+        </form>
+        <p class="bottom-copy">Don't have an account? <button class="link-button" type="button" data-go="register">Sign Up</button></p>
+        <div class="basic-social basic-only"><span>OR</span><button type="button" class="social-icon" data-social="Google" aria-label="Continue with Google">G</button><button type="button" class="social-icon apple-icon" data-social="Apple" aria-label="Continue with Apple">●</button></div>
+      </div>
+
+      <div class="screen" data-screen="register">
+        <div class="form-heading"><h2>Create your account</h2><p>Complete these easy steps to register your account.</p></div>
+        <div class="social-row premium-only">
+          <button class="social-button" type="button" data-social="Google"><b class="google-mark">G</b> Sign up with Google</button>
+          <button class="social-button" type="button" data-social="Apple"><b class="apple-mark">●</b> Sign up with Apple</button>
+        </div>
+        <div class="or-divider premium-only"><span>OR</span></div>
+        <form id="registerForm" novalidate>
+          <label class="field-label" for="registerName">Full Name</label>
+          <input class="text-input" id="registerName" type="text" placeholder="Your full name" autocomplete="name" required>
+          <label class="field-label" for="registerEmail">Email Address</label>
+          <input class="text-input" id="registerEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+          <label class="field-label" for="registerPassword">Password</label>
+          <div class="password-wrap"><input class="text-input" id="registerPassword" type="password" placeholder="Create a password" autocomplete="new-password" required><button class="eye-button" type="button" data-toggle-password="registerPassword" aria-label="Show password">◉</button></div>
+          <label class="field-label" for="registerConfirm">Confirm Password</label>
+          <div class="password-wrap"><input class="text-input" id="registerConfirm" type="password" placeholder="Confirm your password" autocomplete="new-password" required><button class="eye-button" type="button" data-toggle-password="registerConfirm" aria-label="Show password">◉</button></div>
+          <p class="form-error" id="registerError" role="alert"></p>
+          <label class="check-label terms"><input type="checkbox" id="termsCheck"> I agree to the <a href="#terms">Terms &amp; Conditions</a></label>
+          <button class="primary-button" type="submit">Sign Up</button>
+        </form>
+        <p class="bottom-copy">Already have an account? <button class="link-button" type="button" data-go="login">Sign In</button></p>
+      </div>
+
+      <div class="screen" data-screen="otp">
+        <div class="form-heading"><h2>Verify Your Account</h2><p>Enter the 6-digit verification code sent to your email.</p></div>
+        <form id="otpForm" novalidate>
+          <div class="otp-inputs" aria-label="Six digit verification code">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 1" autocomplete="one-time-code">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 2">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 3">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 4">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 5">
+            <input inputmode="numeric" maxlength="1" aria-label="Digit 6">
+          </div>
+          <div class="otp-meta"><span>Code expires in <strong id="otpTimer">02:00</strong></span><button class="link-button" id="resendOtp" type="button">Resend Code</button></div>
+          <p class="form-error" id="otpError" role="alert"></p>
+          <button class="primary-button" type="submit">Verify &amp; Continue</button>
+        </form>
+        <p class="bottom-copy"><button class="link-button" type="button" data-go="login">Back to Login</button></p>
+      </div>
+
+      <div class="screen" data-screen="forgot">
+        <div class="form-heading"><h2>Forgot Password?</h2><p>Enter your email address to receive a reset link.</p></div>
+        <form id="forgotForm" novalidate>
+          <label class="field-label" for="forgotEmail">Email Address</label>
+          <input class="text-input" id="forgotEmail" type="email" placeholder="you@example.com" required>
+          <p class="form-error" id="forgotError" role="alert"></p>
+          <button class="primary-button" type="submit">Send Reset Link</button>
+        </form>
+        <p class="bottom-copy"><button class="link-button" type="button" data-go="login">Back to Login</button></p>
+      </div>
+
+      <div class="screen" data-screen="reset">
+        <div class="form-heading"><h2>Create New Password</h2><p>Choose a strong password to protect your account.</p></div>
+        <form id="resetForm" novalidate>
+          <label class="field-label" for="newPassword">New Password</label>
+          <div class="password-wrap"><input class="text-input" id="newPassword" type="password" placeholder="Enter new password" autocomplete="new-password" required><button class="eye-button" type="button" data-toggle-password="newPassword" aria-label="Show password">◉</button></div>
+          <div class="strength-row"><div class="strength-track"><span id="strengthBar"></span></div><small id="strengthLabel">Enter password</small></div>
+          <ul class="requirements">
+            <li data-rule="length">At least 8 characters</li>
+            <li data-rule="upper">One uppercase letter</li>
+            <li data-rule="lower">One lowercase letter</li>
+            <li data-rule="number">One number</li>
+            <li data-rule="special">One special character</li>
+          </ul>
+          <label class="field-label" for="confirmNewPassword">Confirm Password</label>
+          <div class="password-wrap"><input class="text-input" id="confirmNewPassword" type="password" placeholder="Re-enter new password" autocomplete="new-password" required><button class="eye-button" type="button" data-toggle-password="confirmNewPassword" aria-label="Show password">◉</button></div>
+          <p class="form-error" id="resetError" role="alert"></p>
+          <button class="primary-button" type="submit">Reset Password</button>
+        </form>
+        <p class="bottom-copy"><button class="link-button" type="button" data-go="login">Back to Login</button></p>
+      </div>
+    </section>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer>COMPLETE AUTHENTICATION FLOW · FRONT-END DEMO</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
